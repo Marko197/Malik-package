@@ -11,7 +11,7 @@
   "author": "Marek Malik",
   "license": "ISC",
   "devDependencies": {
-    "mocha": "^6.2.2"
+    "mocha": "^11.7.5"
   },
   "dependencies": {
     "cviko_5": "git+https://github.com/nemethmarci/Marci-package.git"
